@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+
+<html>
+    
+    
+    <head>
+    
+    <meta charset="UTF-8">
+    <meta name="description" content="buy & sell books">
+    
+
+    <title>book store</title>
+
+
+
+</head>
+
+
+
+
+<body>
+
+    <h1>"the world of the books"</h1>
+
+            <h2> buy & sell books</h2>
+
+
+            <div class="header">
+                <h2>logo</h2>
+                <ul>
+                    <li>home</li>
+                    <li>about</li>
+                    <li>services</li>
+                    <li>contact us</li>
+                </ul>
+            </div>
+
+
+            <figure>
+                <img src="https://thumbs.dreamstime.com/b/flying-magic-books-library-367534733.jpg" alt="" width="500">
+                <figcaption>all books is here</figcaption>
+            </figure>
+
+            <form action="" method="get" target="_blank">
+                <section>
+                    <div>
+<label for="username">username</label>                       
+ <input type="text" id="username" required placeholder="user">
+                    </div>
+                    <br>
+                    <div>
+                        <label for="email">email</label>
+                        <input type="email" id="email" required placeholder=".....@gmail.com">
+
+                    </div>
+                    <br>
+                    <div>
+                        <label for="password">password</label>
+                        <input type="password" id="password" required placeholder="password" minlength="10" maxlength="20">
+                    </div>
+                    <br>
+                    <div>
+                        <label for="age">age</label>
+                        <input type="date" id="age" required>
+                    </div>
+                    <br>
+                    <input type="reset" value="RESET">
+                    <input type="submit" value="SEND">
+
+</section>
+                    <hr>
+                    <br>
+
+                    <span>choose here==>> </span><a href="#type1" title="go and sell books">SELL</a>
+                    <span>OR</span>
+                    <a href="#type2" title="go and buy books">BUY</a>
+                    <br><br>
+                    <p id="type1">SELL
+                    </p>
+                    <div>
+                        <label>the book`s photo</label>
+                        <input type="file">
+                        <br><br>
+                        <label>the price <span>$</span></label>
+                        <input type="number" minlength="0" value="0">
+                        <br><br>
+                        <label>the book`s name</label>
+                        <input type="text">
+                        <br><br>
+                        <label for="book">Book Type</label>
+                        <select name="book" id="book">
+                            <option value="" disabled selected>choose genre</option>
+                            <option value="1">Romance</option>
+                            <option value="2">Fantasy</option>
+                            <option value="3">Historical</option>
+                            <option value="4">Self-Help</option>
+                        </select>
+                    </div>
+                    <br><br>
+                    <input id="new" type="radio" name="type" value="new">
+                    <label for="new">new</label>
+
+                    <input id="used" type="radio" name="type" value="used">
+                    <label for="used">used</label>
+                    <br><br>
+                    <input type="submit" value="Done">
+                    <hr>
+
+                    <div>
+                        <p id="type2">BUY
+                        </p>
+                        <label>search for any book =></label>
+                        <input type="search" placeholder="name`s book"> <button>search</button>
+                        <blockquote>
+                            "القارئ يعيش الف حياه قبل ان يموت"</blockquote>
+
+                        <label>what do u prafer</label> <br>
+                            <input list="books" name="type" placeholder="book`s type">
+                            <datalist id="books">
+                                <option value="Romance">
+                                <option value="Fantasy">
+                                <option value="Mystery">
+                                <option value="Fiction">
+                                <option value="Horror">
+                                </option>
+
+                            </datalist>
+
+                            <button>search</button>
+
+                            <br><br>
+                            <hr>
+
+
+
+                            <div class="info">
+
+                                <table border="1">
+                                    <caption> books</caption>
+                                    <thead>
+                                        <tr>
+                                            <th>name</th>
+                                            <th>kind</th>
+                                            <th>price</th>
+                                            <th>Overview</th>
+                                            <th>order</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>The Midnight Library</td>
+                                            <td>Contemporary Fiction </td>
+                                            <td>
+                                                <p><del>25$</del>-18$</p>
+                                            </td>
+                                            <td>A philosophical story about a library between life and death. Each book
+                                                in the library allows the main character to live a different version of
+                                                her life to see "what could have been."</td>
+                                            <td><button>buy</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>The Housemaid</td>
+                                            <td>Psychological Thriller</td>
+                                            <td>
+                                                <p><del>23$</del>-19$</p>
+                                            </td>
+                                            <td>A gripping psychological thriller about a woman who starts working for a
+                                                wealthy family. She soon discovers that the family has dark, dangerous
+                                                secrets hidden behind closed doors</td>
+                                            <td><button>buy</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>It Ends with Us</td>
+                                            <td>Romance Drama</td>
+                                            <td>
+                                                <p><del>30$</del>-22$</p>
+                                            </td>
+                                            <td>A powerful romance drama that follows Lily Bloom. It explores the
+                                                complexities of love and the difficult choice between holding on to the
+                                                past or breaking a cycle of pain.</td>
+                                            <td><button>buy</button></td>
+                                        </tr>
+
+                                    </tbody>
+
+                            </table>
+
+                        </div>
+                        
+                        
+                    </div>
+                
+            </form>
+
+
+
+
+
+
+
+
+</body>
+
+
+
+</html>
